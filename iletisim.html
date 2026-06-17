@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | TOFAŞ</title>
+    <link rel="stylesheet" href="stil.css">
+    <style>
+      
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr; 
+            gap: 64px;
+            align-items: start;
+            max-width: 800px; 
+            margin: 0 auto; 
+        }
+        @media (max-width: 968px) {
+            .contact-layout {
+                gap: 40px;
+            }
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        @media (max-width: 576px) {
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+        }
+
+        .contact-form-wrap {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 40px;
+            position: relative;
+        }
+        .contact-form-wrap::after {
+            content: '';
+            position: absolute;
+            top: 0; right: 0;
+            width: 32px; height: 32px;
+            background: var(--red);
+            clip-path: polygon(100% 0, 0 0, 100% 100%);
+        }
+        .form-group {
+            margin-bottom: 24px;
+        }
+        .form-group label {
+            display: block;
+            font-family: var(--head);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--light);
+            margin-bottom: 8px;
+        }
+        .form-control {
+            width: 100%;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 2px;
+            padding: 14px 16px;
+            color: var(--white);
+            font-family: inherit;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+        .form-control:focus {
+            outline: none;
+            border-color: var(--red);
+            box-shadow: 0 0 12px rgba(208, 2, 27, 0.2);
+        }
+        textarea.form-control {
+            resize: vertical;
+            min-height: 140px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="uyari-bandi">Bu site Web Tasarım dersi kapsamında yapılmıştır ve sitedeki bilgilerin geçerliliği yoktur.</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark"><span>T</span></div>
+      <div class="logo-text">
+        <span class="name">TOFAŞ</span>
+        <span class="sub">Türk Otomobil Fabrikası A.Ş.</span>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="urunler.html">Araçlarımız</a></li>
+        <li><a href="kurumsal.html">Kurumsal</a></li>
+        <li><a href="iletisim.html" class="active">İletişim</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="mobile-nav">
+  <a href="index.html">Ana Sayfa</a>
+  <a href="hakkimizda.html">Hakkımızda</a>
+  <a href="urunler.html">Araçlarımız</a>
+  <a href="kurumsal.html">Kurumsal</a>
+  <a href="iletisim.html">İletişim</a>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="ph-eyebrow">Bize Ulaşın</div>
+    <h1>İletişim</h1>
+    <p>Görüş, öneri ve talepleriniz için hızlı iletişim formu</p>
+  </div>
+</section>
+
+<div class="breadcrumb">
+  <div class="container">
+    <div class="bc-inner">
+      <a href="index.html">Ana Sayfa</a><span class="sep">›</span><span>İletişim</span>
+    </div>
+  </div>
+</div>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="contact-layout">
+      
+      <div class="contact-form-wrap">
+        <div class="s-label" style="margin-bottom:12px;">Hızlı Çözüm</div>
+        <h3 style="font-size:24px; color:var(--white); font-family:var(--head); font-weight:800; text-transform:uppercase; margin-bottom:28px; letter-spacing:1px;">Bize <span>Mesaj Gönderin</span></h3>
+        
+        <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Mesajınız başarıyla iletildi (Demo).');">
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="txtName">Adınız Soyadınız *</label>
+              <input type="text" id="txtName" class="form-control" placeholder="Örn. Ahmet Yılmaz" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="txtEmail">E-Posta Adresiniz *</label>
+              <input type="email" id="txtEmail" class="form-control" placeholder="name@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="txtSubject">Konu *</label>
+            <input type="text" id="txtSubject" class="form-control" placeholder="Başvuru, Öneri, Bilgi Talebi" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="txtMessage">Mesajınız *</label>
+            <textarea id="txtMessage" class="form-control" placeholder="Mesajınızı buraya yazınız..." required></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+            Gönder <span class="btn-icon">→</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark"><span>T</span></div>
+          <div class="logo-text"><span class="name">TOFAŞ</span><span class="sub">Türk Otomobil Fabrikası A.Ş.</span></div>
+        </div>
+        <p>1968'den bu yana Türkiye'nin otomotiv öncüsü.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Sayfalar</h5>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="urunler.html">Araçlarımız</a></li>
+          <li><a href="kurumsal.html">Kurumsal</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Markalar</h5>
+        <ul>
+          <li><a href="#">Fiat</a></li>
+          <li><a href="#">Alfa Romeo</a></li>
+          <li><a href="#">Jeep</a></li>
+          <li><a href="#">Fiat Professional</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>İletişim</h5>
+        <ul>
+          <li>📍 Bursa OSB, Türkiye</li>
+          <li>📞 (224) 483 00 00</li>
+          <li>✉️ info@tofas.com.tr</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TOFAŞ Türk Otomobil Fabrikası A.Ş. Tüm Hakları Saklıdır.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

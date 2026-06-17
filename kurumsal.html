@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurumsal | TOFAŞ</title>
+    <link rel="stylesheet" href="stil.css">
+    <style>
+
+        .corp-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+        .corp-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            padding: 32px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .corp-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(208, 2, 27, 0.3);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+        }
+        .corp-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 4px; height: 100%;
+            background: var(--red);
+            transform: scaleY(0);
+            transition: transform 0.3s ease;
+            transform-origin: bottom;
+        }
+        .corp-card:hover::before {
+            transform: scaleY(1);
+        }
+        .corp-icon {
+            font-size: 36px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+        .corp-card h3 {
+            font-family: var(--head);
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--white);
+            margin-bottom: 12px;
+        }
+        .corp-card p {
+            font-size: 14px;
+            color: var(--silver);
+            line-height: 1.6;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .team-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            overflow: hidden;
+            text-align: center;
+        }
+        .team-avatar {
+            height: 500px;
+            background: var(--panel);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 64px;
+            border-bottom: 1px solid var(--border);
+            position: relative;
+        }
+        .team-info {
+            padding: 24px;
+        }
+        .team-info h4 {
+            font-family: var(--head);
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .team-info span {
+            display: block;
+            font-size: 12px;
+            color: var(--red);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 4px;
+        }
+    </style>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark"><span>T</span></div>
+      <div class="logo-text">
+        <span class="name">TOFAŞ</span>
+        <span class="sub">Türk Otomobil Fabrikası A.Ş.</span>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="urunler.html">Araçlarımız</a></li>
+        <li><a href="kurumsal.html" class="active">Kurumsal</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="mobile-nav">
+  <a href="index.html">Ana Sayfa</a>
+  <a href="hakkimizda.html">Hakkımızda</a>
+  <a href="urunler.html">Araçlarımız</a>
+  <a href="kurumsal.html">Kurumsal</a>
+  <a href="iletisim.html">İletişim</a>
+</nav>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="ph-eyebrow">Yönetim ve İlkeler</div>
+    <h1>Kurumsal</h1>
+    <p>Sürdürülebilir büyüme, evrensel kalite standartları ve güçlü yönetim yapısı</p>
+  </div>
+</section>
+<div class="breadcrumb">
+  <div class="container">
+    <div class="bc-inner">
+      <a href="index.html">Ana Sayfa</a><span class="sep">›</span><span>Kurumsal</span>
+    </div>
+  </div>
+</div>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="s-label">Kurumsal Yapımız</div>
+    <h2 class="s-title">Geleceğe <span>Yön Veren</span> İlkeler</h2>
+    
+    <div class="corp-grid">
+      <div class="corp-card">
+        <span class="corp-icon">📈</span>
+        <h3>Yatırımcı İlişkileri</h3>
+        <p>BİST100 endeksinde işlem gören TOFAŞ (TOASO), şeffaf ve hesap verebilir kurumsal yönetim ilkeleriyle yatırımcılarına sürdürülebilir yüksek katma değer sağlamaktadır.</p>
+      </div>
+      
+      <div class="corp-card">
+        <span class="corp-icon">🌱</span>
+        <h3>Sürdürülebilirlik</h3>
+        <p>Karbon nötr hedefimiz, atık geri dönüşüm oranlarımız ve çevre dostu üretim teknolojilerimizle ekolojik ayak izimizi azaltıyor, yarınlara temiz bir dünya bırakıyoruz.</p>
+      </div>
+      
+      <div class="corp-card">
+        <span class="corp-icon">🛡️</span>
+        <h3>Kalite Politikamız</h3>
+        <p>ISO 9001, IATF 16949 ve ISO 14001 sertifikasyonlarımız ile Bursa fabrikamızdaki tüm üretim süreçlerinde küresel "Dünya Klasında Üretim" standartlarını uyguluyoruz.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--panel">
+  <div class="container">
+    <div class="s-label">Yönetim Yapısı</div>
+    <h2 class="s-title">Üst <span>Yönetim</span></h2>
+    
+    <div class="team-grid">
+  <div class="team-card">
+    <div class="team-avatar" style="background-image: url('images/kurumsal-Levent-Cakiroglu.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center; font-size: 0;"></div>
+    <div class="team-info">
+      <h4>Levent Çakıroğlu</h4>
+      <span>Yönetim Kurulu Başkanı</span>
+    </div>
+  </div>
+  
+  <div class="team-card">
+    <div class="team-avatar" style="background-image: url('images/kurumsal-Samir-Cherfan.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center; font-size: 0;"></div>
+    <div class="team-info">
+      <h4>Samir Cherfan</h4>
+      <span>Yönetim Kurulu Başkan Vekili</span>
+    </div>
+  </div>
+  
+  <div class="team-card">
+    <div class="team-avatar" style="background-image: url('images/kurumsal-cengiz.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center; font-size: 0;"></div> 
+    <div class="team-info">
+      <h4>Cengiz Eroldu</h4>
+      <span>Yönetim Kurulu Üyesi — CEO</span>
+    </div>
+  </div>
+</div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">
+          <div class="logo-mark"><span>T</span></div>
+          <div class="logo-text"><span class="name">TOFAŞ</span><span class="sub">Türk Otomobil Fabrikası A.Ş.</span></div>
+        </div>
+        <p>1968'den bu yana Türkiye'nin otomotiv öncüsü.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Sayfalar</h5>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="urunler.html">Araçlarımız</a></li>
+          <li><a href="kurumsal.html">Kurumsal</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Markalar</h5>
+        <ul>
+          <li><a href="#">Fiat</a></li>
+          <li><a href="#">Alfa Romeo</a></li>
+          <li><a href="#">Jeep</a></li>
+          <li><a href="#">Fiat Professional</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>İletişim</h5>
+        <ul>
+          <li>📍 Bursa OSB, Türkiye</li>
+          <li>📞 (224) 483 00 00</li>
+          <li>✉️ info@tofas.com.tr</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TOFAŞ Türk Otomobil Fabrikası A.Ş. Tüm Hakları Saklıdır.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
